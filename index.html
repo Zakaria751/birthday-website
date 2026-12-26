@@ -10,7 +10,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./style.css" />
+<link rel="stylesheet" href="./gift3d.css" />
 </head>
 <body>
 
@@ -83,6 +85,16 @@
 
       <p class="tap-hint" id="introTapHint" aria-hidden="true">tap anywhere to continue <span class="sparkle-char">✨</span></p>
     </div>
+  </section>
+
+  <!-- ============ SCENE 1.5 — 3D GIFT (Happy Birthday Saloma) ============ -->
+  <section id="gift3d-scene" class="scene" aria-label="3D birthday gift">
+    <!-- canvas, hearts and cats are injected by gift3d.js -->
+    <h1 class="g3-title" id="g3Title" aria-label="Happy Birthday Saloma"></h1>
+    <p class="g3-hint" id="g3Hint">Tap the gift &#127873;</p>
+    <button class="continue-btn g3-continue" id="g3Continue" type="button">
+      <span>Continue</span> <span class="heart-emoji">&#128151;</span>
+    </button>
   </section>
 
   <!-- ============ SCENE 2 — GIFT + MESSAGE ============ -->
@@ -305,6 +317,7 @@
 
 <div class="cursor-sparkle" id="cursorSparkle" aria-hidden="true"></div>
 
+<script src="./gift3d.js"></script>
 <script src="./script.js"></script>
 </body>
 </html>

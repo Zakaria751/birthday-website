@@ -111,6 +111,7 @@ function init(){
   createFloatyField(document.getElementById("floatyFieldGame"), 8);
 
   // scene navigation
+  document.getElementById("g3Continue").addEventListener("click", () => transitionToScene("birthday-scene"));
   document.getElementById("continueBtn").addEventListener("click", () => transitionToScene("memories-scene"));
   document.getElementById("toFinalBtn").addEventListener("click", () => transitionToScene("game-scene"));
 
@@ -171,7 +172,7 @@ function initIntroTapToContinue(){
   if (!scene) return;
   scene.addEventListener("click", () => {
     if (state.currentScene === "intro-scene"){
-      transitionToScene("birthday-scene");
+      transitionToScene("gift3d-scene");
     }
   });
 }
@@ -295,6 +296,7 @@ function transitionToScene(sceneId){
   // small overlap so the outgoing scene finishes its blur-out while the next fades in
   setTimeout(() => {
     current.classList.remove("leaving");
+    if (current.id === "gift3d-scene" && window.Gift3D) window.Gift3D.stop();
   }, 1100);
 
   requestAnimationFrame(() => {
@@ -304,6 +306,7 @@ function transitionToScene(sceneId){
   state.currentScene = sceneId;
 
   // trigger scene-specific reveal choreography
+  if (sceneId === "gift3d-scene" && window.Gift3D) window.Gift3D.start();
   if (sceneId === "birthday-scene") revealBirthdayScene();
   if (sceneId === "memories-scene") revealMemoriesScene();
   if (sceneId === "game-scene") revealGameScene();
