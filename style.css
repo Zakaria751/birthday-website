@@ -156,11 +156,8 @@ img{ max-width: 100%; display: block; }
 #intro-scene{ background: var(--dark-1); }
 #birthday-scene{ background: var(--grad-dream); }
 #memories-scene{ background: var(--grad-dream-2); }
-<<<<<<< HEAD
 #flowers-scene{ background: radial-gradient(120% 100% at 50% 0%, #1a1330 0%, #0d0818 55%, #06040c 100%); }
-=======
 #game-scene{ background: var(--grad-dream); }
->>>>>>> 2f90d9df77fdbf0f4d373065e22b080a3579e3bf
 #final-scene{ background: linear-gradient(180deg, var(--dark-1) 0%, var(--dark-2) 100%); }
 
 /* =========================================================
