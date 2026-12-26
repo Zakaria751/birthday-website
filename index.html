@@ -10,7 +10,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./style.css" />
+<link rel="stylesheet" href="./gift3d.css" />
 </head>
 <body>
 
@@ -83,6 +85,16 @@
 
       <p class="tap-hint" id="introTapHint" aria-hidden="true">tap anywhere to continue <span class="sparkle-char">✨</span></p>
     </div>
+  </section>
+
+  <!-- ============ SCENE 1.5 — 3D GIFT (Happy Birthday Saloma) ============ -->
+  <section id="gift3d-scene" class="scene" aria-label="3D birthday gift">
+    <!-- canvas, hearts and cats are injected by gift3d.js -->
+    <h1 class="g3-title" id="g3Title" aria-label="Happy Birthday Saloma"></h1>
+    <p class="g3-hint" id="g3Hint">Tap the gift &#127873;</p>
+    <button class="continue-btn g3-continue" id="g3Continue" type="button">
+      <span>Continue</span> <span class="heart-emoji">&#128151;</span>
+    </button>
   </section>
 
   <!-- ============ SCENE 2 — GIFT + MESSAGE ============ -->
@@ -191,6 +203,35 @@
     </div>
   </section>
 
+  <!-- ============ SCENE 3.5 — LITTLE GAME ============ -->
+  <section id="game-scene" class="scene" aria-label="A little game">
+    <div class="floaty-field" id="floatyFieldGame" aria-hidden="true"></div>
+
+    <div class="scene-inner game-inner" id="gameInner">
+
+      <div class="game-frame" id="gameFrame">
+        <img class="game-img" id="gameImg" src="./images/up1.jpg" alt="" />
+        <div class="game-placeholder" aria-hidden="true">💗</div>
+        <p class="game-overlay-text" id="gameOverlay" aria-live="polite">I LOVE YOU MOOOOORE &lt;3</p>
+        <div class="burst-field" id="gameBurstField" aria-hidden="true"></div>
+      </div>
+
+      <div class="game-actions" id="gameActions">
+        <button class="game-btn game-btn--main" id="whatBtn" type="button">What is it ?</button>
+
+        <div class="game-choice" id="gameChoice" hidden>
+          <button class="game-btn game-btn--yes" id="yesBtn" type="button">Yes</button>
+          <button class="game-btn game-btn--no" id="noBtn" type="button">No</button>
+        </div>
+
+        <button class="continue-btn" id="gameContinueBtn" type="button" hidden>
+          <span>Continue</span> <span class="heart-emoji">💗</span>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
   <!-- ============ SCENE 4 — FINAL ============ -->
   <section id="final-scene" class="scene" aria-label="A final birthday moment">
     <div class="floaty-field floaty-field--calm" id="floatyFieldFinal" aria-hidden="true"></div>
@@ -285,6 +326,7 @@
 
 <div class="cursor-sparkle" id="cursorSparkle" aria-hidden="true"></div>
 
+<script src="./gift3d.js"></script>
 <script src="./script.js"></script>
 </body>
 </html>
